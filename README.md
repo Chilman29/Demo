@@ -1,3 +1,4 @@
 # Demo
-This is my first Git repository 
-Author-Chilman Bishnoi
+This is my first Git repository. 
+<br>
+Author - Chilman Bishnoi
